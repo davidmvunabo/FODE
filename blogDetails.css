@@ -1,0 +1,149 @@
+.logos2{
+    height: 75vh;
+    width: 100%;
+}
+h1{
+    color: #6a9b2e;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    font-size: 15px;
+}
+.mark{
+    display: flex;
+}
+.mark .content{
+    margin-left: 20px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.mark .content p{
+    color: #999;
+    font-size: 12px;
+}
+.mark .content i {
+    color: #6a9b2e;
+    margin-right: 10px;
+    font-size: 12px;
+    font-weight: bold;
+}
+.logos2 img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.imagesGestion ion-icon {
+    font-size: 20px;
+    color: #6a9b2e;
+}
+.imagesGestion h2{
+    color: #6a9b2e;
+    margin-bottom: 20px;
+}
+.owl-nav .owl-prev, .owl-nav .owl-next {
+    position: absolute;
+    top: 40%;
+    height: 50px;
+    width: 50px;
+    background-color: rgba(0, 0, 0, 0.699) !important;
+    color: #6a9b2e;
+}
+.commnts{
+    padding: 20px;
+    margin-top: 20px;
+    position: relative;
+    width: 100%;
+      
+}
+.commnts h2{
+    color: #6a9b2e;
+    font-size: 15px;
+    padding: 20px;
+    border-bottom:1px solid #6a9b2e;
+}
+.commnts .pack{
+    overflow-y: auto;
+    height: 200px;
+    width: 100%;
+    background: #e7e7e7;
+    padding: 20px;
+}
+.commnts .pack .posts{
+    display: flex;
+    align-items: self-start;
+    justify-content: start;
+    padding: 20px;
+    box-shadow: 0 0 10px #6a9b2e;
+    border-radius: 10px;
+    background: #fff;
+    margin-bottom: 15px;
+}
+.commnts .pack .posts .bx{
+    font-size: 20px;
+    box-shadow: 0 0 10px #6a9b2e;
+    color: #6a9b2e;
+    margin-right: 20px;
+    border-radius:50% ;
+}
+.commnts .pack .posts .content p:nth-child(1){
+    font-size: 12px;
+    color: #000;
+    margin-bottom: 10px;
+}
+.commnts .pack .posts .content p{
+    font-size: 12px;
+    color: #999;
+}
+.commnts form{
+    display: flex;
+    align-self: start;
+    border-top:2px solid #ccc ;
+    width: 100%;
+}
+.commnts form input{
+    width: 220px;
+    border: 1px solid #999;
+    margin-right: 5px;
+}
+.commnts form button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #6a9b2e;
+    width: 70px;
+    box-sizing: border-box;
+    outline: none;
+    border: none;
+    margin-left: 5px;
+}
+.commnts form button i{
+    font-size: 15px;
+    color: #fff;
+   
+    font-weight: 600;
+}
+.commnts form textarea{
+    width: calc(100% - 300px);
+    resize: none;
+    
+}
+.commnts form input,.commnts form textarea,.commnts form button{
+    height: 40px;
+    padding-left: 20px;
+}
+@media (max-width:964px) {
+    .commnts form{
+        display: flex;
+        flex-direction: column;
+        align-self: start;
+        border-top:2px solid #ccc ;
+        width: 100%;
+    }
+    .commnts form input,.commnts form textarea,.commnts form button{
+        width:100%;
+        margin-top:10px;
+        margin-right: 0;
+        margin-left: 0;
+    }
+}

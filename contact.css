@@ -1,0 +1,148 @@
+.contact-form{
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    margin-top: 75px;
+    height: auto;
+}
+
+.form{
+    width: 60%;
+    margin-right: 20px;
+    height: 100%;
+}
+.images{
+    width: 40%;
+    height: 100%;
+    position: relative;
+}
+.images img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.images p{
+    position: absolute;
+    color: #cfa472;
+    font-weight: bold;
+    font-size: 15px;
+    top: 0;
+    right: 0;
+    background: rgba(0, 0, 0, 0.473);
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.form .message{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.form .message h2{
+    color: #6a9b2e;
+    font-size: 15px;
+    font-weight: bold;
+}
+.form .message p{
+    font-size: 13px;
+    color: #999;
+    margin-top: 20px;
+}
+.form form{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    height: auto;
+
+    
+}
+.form form .error-msg{
+    display: block;
+    font-size: 20px;
+    margin: 10px 0;
+    background: #ff0537;
+    color: #fff;
+    border-radius: 5px;
+    padding: 10px;
+}
+.form form .content{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+    width: 100%;
+}
+.form form .content .label ion-icon{
+    background-color: transparent;
+    color: #999;
+}
+.form form .content .label p{
+    font-size: 12px;
+    font-weight: 500;
+    color: #999;
+}
+.form form .content input{
+    border:1px solid #6a9b2e;
+    width: 90%;
+    height: 40px;
+    padding-left: 20px;
+}
+.form form .content ion-icon{
+    font-size: 20px;
+    color: #fff;
+    padding: 10px 20px;
+    background: #6a9b2e;
+    font-weight: bold;
+
+}
+.form form .content textarea{
+    border:1px solid #6a9b2e;
+    height: 80px;
+    padding: 20px;
+    resize: none;
+    width: 100%;
+}
+.form form .content input[type="submit"]{
+    background-color:#6a9b2e;
+    width: 100%;
+    height: 40px;
+    padding-left: 20px;
+    color: #fff;
+    font-weight: 600;
+}
+.form form .content input[type="submit"]:hover{
+    background-color:#5e9b14;
+}
+
+.date2{
+    color: #6a9b2e;
+    font-size: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;   
+}
+.form a{
+    color: #6a9b2e;
+    font-size: 13px;
+    text-decoration: underline;
+    padding: 100px;
+}
+@media (max-width:964px) {
+    .contact-form{
+        display: flex;
+        flex-direction: column;
+    }
+    .form{
+        width: 100%;
+    }
+    .images{
+        display: none;
+    }
+}

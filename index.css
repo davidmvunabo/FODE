@@ -1,0 +1,640 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600&display=swap');
+*{
+    font-family:'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    border: none;
+    text-decoration: none;
+}
+ ::-webkit-scrollbar{
+    width: 8px;
+}
+::-webkit-scrollbar-thumb{
+    background-color: #6a9b2e;
+}
+ 
+ body{
+     position: relative;
+     background-color: #eee;
+ }
+ html{
+     scroll-behavior: smooth;
+     font-size: 62.5%;
+ }
+ header{
+     display: flex;
+     align-items: center;
+     justify-content: space-between;
+     height: 50px;
+     padding: 0 10%;
+     position: fixed;
+     top: 0;
+     left: 0;
+     right: 0;
+     background-color: rgba(255 255 255 /0.9);
+     box-shadow: 0 0 10px rgba(0,0,0,0.2) ;
+     z-index:10 ;
+ }
+ .menu{
+     display: flex;
+ }
+
+ .menu li{
+     margin: 0 15px;
+     list-style: none;
+ }
+ .menu li a{
+     font-size: 14px;
+     color: #999;
+     position: relative;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+ }
+ .menu li a  ion-icon{
+    margin-right: 10px;
+    font-size: 20px;
+    color: #6a9b2e;
+ }
+ .menu li a::before{
+     position: absolute;
+     top: -5px;
+     left: 0;
+     content: "";
+     width: 0;
+     height: 2px;
+     border-radius: 6px;
+     background-color: #6a9b2e;
+     transition: 0.5s;
+ }
+ .menu li a:hover::before{
+     width: 100%;
+ }
+ #loader {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 9999;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+#loader img {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+ .menu li a::after{
+     position: absolute;
+     bottom: -5px;
+     right: 0;
+     content: "";
+     width: 0;
+     height: 2px;
+     border-radius: 6px;
+     background-color: #6a9b2e;
+     transition: 0.5s;
+ }
+ .menu li a:hover::after{
+     width: 100%;
+ }
+ .menu li a:hover{
+     color: #6a9b2e;
+ }
+.logo {
+    color: #6a9b2e;
+    font-size: 15px;
+    font-weight: bold;
+}
+.logo span{
+    color: #999;
+}
+
+/* ---------------------Fode Home-------------------------------- */
+#home{
+    height:calc(75vh - 50px);
+    color: #fff;
+    margin-top: 50px;
+}
+#home .item{
+    width:100%;
+    height: 100%;
+    position: relative;
+}
+#home .item img{
+    width: 100%;
+    height:100%;
+    object-fit: cover;
+}
+#home .item .texte{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.589);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+    border-radius: 6px;
+}
+#home .texte P{
+    font-weight: 400;
+    font-size: 15px;
+}
+
+#home .texte img{
+    width: 110px;
+    height: 110px;
+    margin-bottom: 20px;
+    object-fit: cover;
+    border-radius: 50%;
+   
+}
+#home ion-icon {
+    font-size: 20px;
+    color: #6a9b2e;
+}
+.owl-nav .owl-prev, .owl-nav .owl-next {
+    position: absolute;
+    top: 40%;
+    height: 50px;
+    width: 50px;
+    background-color: rgba(0, 0, 0, 0.699) !important;
+    color: #6a9b2e;
+}
+.owl-nav .owl-prev:hover, .owl-nav .owl-next:hover{
+    background-color: rgba(0,0,0,0.5);
+}
+.owl-nav .owl-prev{
+    left: 0;
+}
+.owl-nav .owl-next{
+    right: 0;
+}
+/* =======================BOOK============================ */
+/*  Book*/
+.container{
+    max-width: 85%;
+    margin: auto;
+}
+.flex_space{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+input{
+    border: none;
+    width: 100%;
+}
+.book{
+    padding: 40px 0;
+    background-color: #afafaf ;
+    color: #fff;
+    border-top:5px solid #6a9b2e;
+}
+.book .grid{
+    display: flex;
+    flex-direction: row;
+    margin-right: 8%;
+}
+.book h1{
+    font-size: 18px;
+    font-family: serif;
+    margin-left: 10%;
+}
+.book h1 span{
+    color: #6a9b2e;
+}
+.book input{
+    padding: 10px 20px;  
+    margin-left: 10px; 
+    outline: 0;
+    border-radius: 8px;
+}
+.book input:focus{
+    outline: outset 2px solid #6a9b2e;
+    box-shadow: 0 0 10px #6a9b2e9c;
+}
+.book input:nth-last-child(1){
+    background-color: #6a9b2e;
+    color: #fff;
+}
+/* end Book*/
+
+/* ======================Missions======================== */
+
+.mission{
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px #6a9b2e9c;
+}
+.all .text h1{
+    font-size: 18px;
+    font-weight: bold;
+    color: #6a9b2e;
+    margin-bottom: 20px;
+}
+.all .content .cont{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #272727;
+    padding: 20px;
+}
+.mission ion-icon{
+    font-size: 20px;
+    color: #6a9b2e;
+    margin-right: 10px;
+}
+.all .content .contenu{
+    font-size: 15px;
+    color: #272727;
+}
+.all  h2 a{
+    color: #6a9b2e;
+    font-size: 15px;
+    font-weight: 100;
+    text-decoration: underline;
+}
+/* ================Footer============= */
+
+footer{
+    background-color: #6a9b2e;
+    color:#fff ;
+    padding: 10% 0 5% 0;
+    margin-top: 30px;
+}
+footer img{
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 50%;
+
+}
+footer .container{
+    display: flex;
+    align-items:center;
+    justify-content: center;
+}
+footer .grid{
+    grid-template-columns: 6fr 3fr 3fr;
+}
+footer .box{
+    width: calc(100% / 3);
+    margin-left: 10px;
+    
+}
+footer ul {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+}
+footer ul a{
+    line-height: 23px;
+    font-size: 15px;
+    color: #fff;
+    text-decoration: underline;
+}
+footer p{
+    color: #fff;
+}
+footer .box .icon ion-icon{
+    font-size: 20px;
+    color: #272727;
+}
+.foot1 ion-icon{
+    font-size: 20px;
+    color: #272727;
+}
+footer .idbox .foot1{
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    margin-top: 10px;
+}
+#cookie-banner{
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100vw;
+    padding: 10px;
+    background: #272727;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10000;
+}
+#cookie-banner p{
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    margin-right:10px ;
+}
+#cookie-banner button{
+    padding: 10px 20px;
+    background-color: #fff;
+    color: #272727;
+    cursor: pointer;
+    margin-right: 10px;
+
+}
+.legal{
+    background-color: #272727;
+    padding: 15px 0;
+    color: #fff;
+
+}
+footer .legal p{
+    text-align: center;
+}
+.contact{
+    position: absolute;
+    top: -150%;
+    left: 50%;
+    transform: translate(-50%,-50%) scale(1.15);
+    width: 300px;
+    height: auto;
+    padding: 30px;
+    background-color: #fff;
+    z-index: 2;
+    opacity: 0;
+    box-shadow: 5px 5px 3px rgba(0,0,0,0.2);
+    transition: transform 300ms ease-in-out,opacity 300ms ease-in-out;
+}
+body.showLoginForm .contact{
+    top: 20%;
+    opacity: 1;
+    transform: translate(-50%,-50%) scale(1);
+    z-index: 100;
+}
+.contact .contant-content{
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+.contact .content{
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+}
+.contact .content p{
+    color: #999;
+    font-size: 15px;
+}
+.contact .content p:nth-child(1){
+    color: #6a9b2e;
+    margin-bottom: 10px;
+    font-weight: 700;
+    font-size: 15px;
+}
+.formulaire form{
+    width: 100%;
+}
+.formulaire form .boite{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 10px;
+}
+.formulaire form .boite label{
+    color: #6a9b2e;
+    font-size: 10px;
+}
+.formulaire form .boite input{
+    padding-left: 10px;
+    border: 1px solid #6a9b2e;
+    border-radius: 8px;
+    margin-top: 10px;
+    font-size: 13px;
+    width: 100%;
+    height: 40px;
+}
+.formulaire form .boite input[type="submit"]{
+    background-color: #6a9b2e;
+    color: #fff;
+    font-weight: 700;
+}
+.formulaire form .boite textarea{
+    padding-left: 10px;
+    border: 1px solid #6a9b2e;
+    border-radius: 8px;
+    margin-top: 10px;
+    font-size: 13px;
+    width: 100%;
+    resize: none;
+    height: 60px;
+}
+.contact ion-icon {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    width: 40px;
+    height: 40px;
+    background-color: #6a9b2e;
+    color: #fff;
+    font-size: 25px;
+    font-weight: 600;
+    text-align: center;
+    border-radius: 50%;
+    cursor: pointer;
+}
+/* ==============Quisommes nous=========================== */
+
+.logos{
+    width: auto;
+    position: relative;
+    height: 50vh;
+    margin-top: 50px;
+  
+}
+.logos img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.logos .content{
+    position: absolute;
+    top: 0;
+    right: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.623);
+}
+.logos .content p a{
+    background-color: #6a9b2e;
+    font-size: 13px;
+    font-weight: bold;
+    color: #fff;
+    padding: 10px 20px;
+}
+.logos .content p:nth-child(1){
+    color: #fff;
+    font-size: 15px;
+    font-weight: bold;
+    padding-left: 20px;
+    margin-bottom: 20px;
+}
+.historique span{
+    color: #6a9b2e;
+    font-weight: bold;
+    font-size: 15px;
+}
+.historique span a{
+    color: #6a9b2e;
+    font-weight: bold;
+    font-size: 25px;
+}
+
+.historique .content .contenu{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    margin-top: 20px;
+}
+.historique .content .contenu p{
+    margin-bottom: 20px;
+    font-size: 15px;
+    text-align: justify;
+    color: #272727;
+}
+.histori{
+    box-shadow: none;
+    background-color: #e4e4e4;
+    border-radius: 0;
+}
+.date{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    background-color:#272727;
+}
+.date p{
+    color: #fff;
+    font-size: 10px;
+    font-weight: 100;
+}
+
+@media (max-width:964px) {
+    header .menu{
+        display: none;
+    }
+    header{
+        padding: 0 20px;
+    }
+    .toogle_menu{
+        display: flex;
+        height: 40px;
+        width: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        cursor: pointer;
+    }
+    .toogle_menu::before{
+        position: absolute;
+        content: "";
+        height: 3px;
+        width: 28px;
+        background-color: #6a9b2e;
+        border-radius: 6px;
+        box-shadow: 0 10px 0 #6a9b2e;
+        transform:translateY(-10px) ;
+        transition: .5s;
+
+    }
+    .toogle_menu.active::before{
+        transform:translateY(0px) rotate(135deg) ;
+        box-shadow: 0 0 0 #6a9b2e;
+    }
+    .toogle_menu.active::after{
+        transform:translateY(0px) rotate(-135deg) ;
+   
+    }
+    .toogle_menu::after{
+        position: absolute;
+        content: "";
+        height: 3px;
+        width: 28px;
+        background-color: #6a9b2e;
+        border-radius: 6px;
+        transform:translateY(10px) ;
+        transition: .5s;
+
+    }
+   
+    header .menu.responsive{
+        display: flex;
+        position: absolute;
+        top: 50px;
+        left: 60px;
+        width: calc(100% - 60px);
+        padding-left: 20px;
+        display: flex;
+        align-items:flex-start;
+        justify-content: center;
+        background-color: #272727;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        flex-direction: column;
+
+
+    }
+    header .menu.responsive li{
+        margin: 15px 0;
+
+    }
+    #home .texte{
+        top:130px;
+    }
+    #home .texte P{
+        font-size: 19px;
+    }
+    #home .texte .flex a{
+        font-size: 13px;
+    }
+    .book{
+        margin: 0;
+    }
+    .book .flex_space{
+        display: flex;
+        flex-direction: column;
+    }
+    .book .form form input{
+        margin-top: 10px;
+    }
+    .book .form form{
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        margin-top: 20px;
+    }
+    .mission ion-icon{
+        font-size: 20px;
+        
+    }
+    footer .grid{
+        display: flex;
+        flex-direction: column;
+    }
+    footer .box{
+        width: 100%;
+        margin-bottom: 20px;
+    }
+}

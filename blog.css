@@ -1,0 +1,248 @@
+*{
+    text-decoration: none;
+    transition:0.5s;
+}
+body{
+    background-color: #fff;
+    position: relative;
+}
+.blog{
+    display: flex;
+    align-items: start;
+    justify-content: start;
+    margin-top: 20px;
+}
+.blog .left{
+    width: 60%;
+    background-color: #fff;
+    padding: 10px;
+    border-left:5px solid #6a9b2e;
+    box-shadow: 0 0 10px  #999;
+    border-radius:8px;
+}
+.blog .left h1{
+    font-size: 15px;
+    color: #6a9b2e;
+    padding: 20px;
+    border-bottom:1px solid #6a9b2e;
+}
+.blog .left .page{
+    width: 100%;
+    display: block;
+}
+.blog .left .page .content{
+    display: flex;
+    align-items: start;
+    justify-content: start;
+    width: 100%;
+    height: 20%;
+    margin-top: 20px;
+    border-bottom:1px solid #ccc;
+}
+.blog .left .page .content img{
+    width: 25%;
+    height: 100%;
+    object-fit: cover;
+}
+.blog .left .page .content .text{
+    width: 75%;
+    height: 100%;
+    padding: 20px;
+}
+.blog .left .page .content .text h2{
+   color: #6a9b2e;
+   font-size: 14px;
+   font-weight: 700;
+   margin-bottom: 20px;
+   
+}
+.blog .left .page .content .text h2 span{
+    color: #999;
+}
+.blog .left .page .content .text a{
+    background: #6a9b2e;
+    color: #fff;
+    padding: 10px 20px;
+    font-size: 13px;
+   
+}
+.rights{
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-left: 20px;
+    border-radius:8px;
+    
+}
+
+.blog .right{
+    width: 100%;
+    padding: 10px;
+    background-color: #fff;
+    box-shadow: 0 0 10px  #999;
+    
+    border-radius:8px;
+    background: #272727;
+}
+.blog .right h2{
+    font-size: 15px;
+    color: #6a9b2e;
+    padding: 20px;
+    border-bottom:1px solid #6a9b2e;
+}
+.blog .right .page{
+    display: block;
+    align-items: start;
+    justify-content: start;
+}
+.blog .right .page .content{
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    margin-top: 20px;
+}
+.blog .right .page .content a:hover{
+    color: #6a9b2e;
+}
+.blog .right .page .content a{
+    font-size: 15px;
+    color: #fff;
+    font-weight:400;
+    /* text-decoration: underline; */
+}
+::placeholder{
+    color:#fff;
+}
+.blog .right .page .content ion-icon{
+    font-size: 15px;
+    font-weight:400;
+    color: #6a9b2e;
+    text-decoration: underline;
+    margin-right: 10px;
+}
+#pagination{
+    margin-top: 20px;
+    width: 100%;
+    display: flex;
+    overflow-x: auto;
+}
+#pagination a{
+    border-radius: 50%;
+    color: #000;
+    font-size: 12px;
+    font-weight: 300;
+}
+.Gallery{
+    width: 100%;
+    height: auto;
+    margin-top: 20px;
+    box-shadow: 0 0 10px  #999;
+    background-color: #272727;
+    padding: 20px;
+    
+    border-radius:8px;
+}
+.Gallery h2{
+    margin-bottom: 20px;
+    border-bottom:1px solid #6a9b2e;
+    font-size: 15px;
+    color: #6a9b2e;
+}
+.subscribe{
+    width: 100%;
+    height: auto;
+    margin-top: 20px;
+    border-radius:8px;
+   
+    padding: 20px;
+    background-color: #272727;
+    box-shadow: 0 0 10px  #999;
+}
+.subscribe h2{
+    margin-bottom: 20px;
+    border-bottom:1px solid #fff;
+    font-size: 15px;
+    color: #fff;
+}
+.subscribe form input{
+    background-color:#272727;
+    height: 40px;
+    border-radius:8px;
+    border: 1px solid #fff;
+    padding-left:20px ;
+    color:#fff;
+    margin-bottom: 10px;
+}
+.subscribe form input[type="submit"]{
+    background: #fff;
+    color: #272727;
+    font-size:15px;
+    font-weight: bold;
+}
+.subscribe form input[type="submit"]:hover{
+    cursor:pointer;
+    background-color:#6a9b2e;
+    border:1px solid #6a9b2e;
+    color:#fff;
+}
+.Gallery .item{
+    height: 100%;
+}
+.Gallery ion-icon {
+    font-size: 20px;
+    color: #6a9b2e;
+}
+.Gallery h2{
+    color: #6a9b2e;
+    font-weight: 700;
+}
+.Gallery img{
+    width: auto;
+    height: auto;
+    object-fit: cover;
+}
+.i{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+.i p{
+    color: #000;
+    font-weight: bold;
+    font-size: 13px;
+}
+.i .content{
+    margin-bottom: 10px;
+}
+.i video{
+    height: 200px;
+    object-fit: cover;
+    width: 100%;
+}
+
+@media (max-width:964px) {
+    .blog{
+        display: block;
+    
+    }
+    .blog .left{
+        margin-bottom: 20px;
+        width: 100%;
+    }
+    .blog .rights{
+        margin-bottom: 20px;
+        width: 100%;
+        margin-left: 0;
+        
+    }
+    .blog .left .page .content{
+        display: flex;
+        flex-direction: column;
+    }
+    .blog .left .page .content img{
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+    }
+}
